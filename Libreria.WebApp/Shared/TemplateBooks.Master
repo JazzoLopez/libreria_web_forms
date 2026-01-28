@@ -1,0 +1,78 @@
+﻿<%@ Master 
+    Language="C#" 
+    AutoEventWireup="true" 
+    CodeBehind="TemplateBooks.master.cs" 
+    Inherits="Libreria.WebApp.Shared.TemplateBooks" 
+%>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+
+    <title>Librería</title>
+
+    <link href="~/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/Content/font-awesome.min.css" rel="stylesheet" />
+    <link href="~/Content/Pagination.css" rel="stylesheet" />
+
+    <asp:ContentPlaceHolder 
+        ID="head" 
+        runat="server" />
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+        
+        <span class="navbar-brand mb-0 h1">Librería</span>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <asp:HyperLink ID="lnkLibros" runat="server" CssClass="nav-link" NavigateUrl="~/Store/Book.aspx">
+                        <i class="fa fa-book" aria-hidden="true"></i> Libros
+                    </asp:HyperLink>
+                </li>
+                 <li class="nav-item">
+                    <asp:HyperLink ID="lnkAutores" runat="server" CssClass="nav-link" NavigateUrl="~/Store/Autor.aspx">
+                        <i class="fa fa-users" aria-hidden="true"></i> Autores
+                    </asp:HyperLink>
+                </li>
+                <li class="nav-item">
+                    <asp:HyperLink ID="lnkPruebaMensaje" runat="server" CssClass="nav-link" NavigateUrl="~/Store/PruebaMensaje.aspx">
+                        <i class="fa fa-envelope" aria-hidden="true"></i> Mensaje Edad
+                    </asp:HyperLink>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server" />
+        <main class="container mt-4 ">
+            <asp:ContentPlaceHolder 
+                ID="ContentPlaceHolder1" 
+                runat="server" />
+
+        </main>
+    </form>
+
+    <footer>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+            © <%=DateTime.Now.Year %> Copyright: Jazziel Rodríguez López
+        </div>
+    </footer>
+
+        <script src='<%= ResolveUrl("~/Scripts/bootstrap.bundle.min.js") %>'></script>
+        <script src='<%= ResolveUrl("~/Scripts/autor-validations.js") %>'></script>
+        <script src='<%= ResolveUrl("~/Scripts/jquery-3.7.1.min.js") %>'></script>
+</body>
+</html>

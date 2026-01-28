@@ -1,0 +1,49 @@
+﻿/* Estilo para forzar la paginación del GridView a verse como Bootstrap 5 */
+.pagination-container table {
+    display: inline-block;
+    border-radius: 0.25rem;
+}
+
+.pagination-container td {
+    border: none;
+    padding: 0;
+}
+
+.pagination-container a,
+.pagination-container span {
+    position: relative;
+    display: block;
+    padding: 0.5rem 0.75rem;
+    text-decoration: none;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    color: #0d6efd; /* Azul Bootstrap */
+    margin-left: -1px;
+}
+
+    .pagination-container a:hover {
+        background-color: #e9ecef;
+        color: #0a58ca;
+    }
+
+/* Estilo para la página actual (el span que no tiene link) */
+.pagination-container span {
+    z-index: 3;
+    color: #fff;
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+/* Redondear esquinas del primer y último elemento */
+.pagination-container tr td:first-child a,
+.pagination-container tr td:first-child span {
+    border-top-left-radius: 0.25rem;
+    border-bottom-left-radius: 0.25rem;
+    margin-left: 0;
+}
+
+.pagination-container tr td:last-child a,
+.pagination-container tr td:last-child span {
+    border-top-right-radius: 0.25rem;
+    border-bottom-right-radius: 0.25rem;
+}

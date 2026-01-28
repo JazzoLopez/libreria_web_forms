@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="c3e6cd0c-1a88-4748-96de-029f08af3400" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:56505/Services/ServiceLibro.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ServiceLibro.xsd" MetadataType="Schema" ID="0d328bd2-d69f-49e2-b849-c6bd478db33d" SourceId="1" SourceUrl="http://localhost:56505/Services/ServiceLibro.svc?xsd=xsd2" />
+    <MetadataFile FileName="ServiceLibro1.xsd" MetadataType="Schema" ID="8ea207d2-34db-42ff-b7b2-c74ca9afa6cd" SourceId="1" SourceUrl="http://localhost:56505/Services/ServiceLibro.svc?xsd=xsd0" />
+    <MetadataFile FileName="ServiceLibro2.xsd" MetadataType="Schema" ID="eb9fc102-ef5e-4612-a0b6-f5da76ab6538" SourceId="1" SourceUrl="http://localhost:56505/Services/ServiceLibro.svc?xsd=xsd1" />
+    <MetadataFile FileName="ServiceLibro.disco" MetadataType="Disco" ID="c1c7a6a3-a0a3-406d-b495-2e8144e546fe" SourceId="1" SourceUrl="http://localhost:56505/Services/ServiceLibro.svc?disco" />
+    <MetadataFile FileName="ServiceLibro.wsdl" MetadataType="Wsdl" ID="29c6ca01-a167-4671-b255-807db619ccf3" SourceId="1" SourceUrl="http://localhost:56505/Services/ServiceLibro.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
